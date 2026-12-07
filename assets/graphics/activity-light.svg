@@ -23,7 +23,7 @@
   <rect x="0.5" y="0.5" width="839" height="161" rx="14" fill="#fafafa" stroke="#e5e5e5"/>
 
   <text x="32" y="30" class="mono">CONTRIBUTION PULSE · 52 WEEKS</text>
-  <text x="618" y="30" class="mono">PEAK: 92/WK · TOTAL: 854</text>
+  <text x="618" y="30" class="mono">PEAK: 92/WK · TOTAL: 853</text>
 
   <!-- Subtle gridlines -->
   <line x1="32" y1="67.5" x2="808" y2="67.5" stroke="#e5e5e5" stroke-dasharray="2 4"/>
